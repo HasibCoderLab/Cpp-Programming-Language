@@ -1,0 +1,13 @@
+// ================================================
+//               Language: C++ / Cpp
+//               Topic   : [Strings]
+//               Problem :👉👉 [8]
+//               Want    :clear.cpp             
+// ================================================
+#include <iostream>
+using namespace std;
+int main(){
+   string s; ;
+    return 0 ;
+}
+ git commit -m"create a file practice 'string'in Cpp"

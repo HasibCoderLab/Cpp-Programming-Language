@@ -1,0 +1,14 @@
+// ================================================
+//               Language: C++ / Cpp
+//               Topic   : [while loop]
+//               Problem : 👉👉 [6]
+//               Want    : DigitSum_while.cpp
+//                        
+// ================================================
+#include <iostream>
+using namespace std;
+int main(){
+    return 0 ;
+}
+
+solve 1st problem of while loop in C++

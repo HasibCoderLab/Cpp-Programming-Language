@@ -1,0 +1,12 @@
+// ================================================
+//               Language: C++ / Cpp
+//               Topic   : [Condition]
+//               Problem : 👉👉 [1]
+//               Want    : 
+//                        
+// ================================================
+#include <iostream>
+using namespace std;
+int main(){
+    return 0 ;
+}
